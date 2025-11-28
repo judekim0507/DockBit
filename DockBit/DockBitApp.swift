@@ -17,7 +17,7 @@ struct DockBitApp: App {
             EmptyView()
         }
         .commands {
-            CommandGroup(replacing: .newItem) { }
+            CommandGroup(replacing: .newItem) {}
         }
     }
 }
@@ -33,7 +33,8 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.variableLength)
 
         if let button = statusItem.button {
-            button.image = NSImage(systemSymbolName: "rectangle.stack.fill", accessibilityDescription: "DockBit")
+            button.image = NSImage(
+                systemSymbolName: "rectangle.stack.fill", accessibilityDescription: "DockBit")
             button.action = #selector(togglePopover)
             button.sendAction(on: [.leftMouseUp, .rightMouseUp])
         }
@@ -45,7 +46,9 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         popover.contentViewController = NSHostingController(rootView: ContentView())
 
         // Add event monitor to close popover when clicking outside
-        eventMonitor = NSEvent.addGlobalMonitorForEvents(matching: [.leftMouseDown, .rightMouseDown]) { [weak self] event in
+        eventMonitor = NSEvent.addGlobalMonitorForEvents(matching: [
+            .leftMouseDown, .rightMouseDown,
+        ]) { [weak self] event in
             if self?.popover.isShown == true {
                 self?.popover.performClose(nil)
             }
@@ -76,7 +79,8 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         let menu = NSMenu()
 
         // Add "Open DockBit" option
-        menu.addItem(NSMenuItem(title: "Open DockBit", action: #selector(openMainWindow), keyEquivalent: ""))
+        menu.addItem(
+            NSMenuItem(title: "Open DockBit", action: #selector(openMainWindow), keyEquivalent: ""))
 
         menu.addItem(NSMenuItem.separator())
 
@@ -102,12 +106,9 @@ class AppDelegate: NSObject, NSApplicationDelegate {
         }
 
         menu.addItem(NSMenuItem.separator())
-
-        // Add support/donate
-        menu.addItem(NSMenuItem(title: "Support DockBit", action: #selector(openDonations), keyEquivalent: ""))
-
         // Add about
-        menu.addItem(NSMenuItem(title: "About DockBit", action: #selector(openAbout), keyEquivalent: ""))
+        menu.addItem(
+            NSMenuItem(title: "About DockBit", action: #selector(openAbout), keyEquivalent: ""))
 
         menu.addItem(NSMenuItem.separator())
 

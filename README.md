@@ -11,7 +11,6 @@ Manage multiple Dock configurations from your menu bar. Create profiles for diff
 - **Quick Switching**: Apply Dock configs with one click
 - **Global Hotkeys**: Trigger profiles from keyboard shortcuts
 - **Shortcuts Integration**: Automate with macOS Shortcuts
-- **Drag & Drop**: Reorder apps easily
 
 ## Installation
 
@@ -40,8 +39,6 @@ open DockBit.xcodeproj
 - Accessibility permissions (for hotkeys)
 
 ## Support
-
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-yellow.svg)](https://buymeacoffee.com/judekim)
 
 Built by [Jude Kim](https://judekim.ca)
 

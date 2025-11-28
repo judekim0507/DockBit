@@ -1,0 +1,74 @@
+{
+  "fill" : {
+    "linear-gradient" : [
+      "display-p3:0.70557,0.78516,0.80811,1.00000",
+      "display-p3:0.39917,0.39624,0.39966,1.00000"
+    ]
+  },
+  "groups" : [
+    {
+      "layers" : [
+        {
+          "blend-mode" : "normal",
+          "fill-specializations" : [
+            {
+              "appearance" : "dark",
+              "value" : {
+                "solid" : "display-p3:0.00000,0.00000,0.00000,1.00000"
+              }
+            }
+          ],
+          "glass" : false,
+          "image-name" : "Mask group.png",
+          "name" : "Mask group",
+          "opacity" : 0.67,
+          "position" : {
+            "scale" : 1,
+            "translation-in-points" : [
+              0,
+              344.2964748811216
+            ]
+          }
+        },
+        {
+          "glass" : false,
+          "image-name" : "Frame 4 3.png",
+          "name" : "Frame 4 3",
+          "position" : {
+            "scale" : 1.32,
+            "translation-in-points" : [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "glass" : false,
+          "image-name" : "Frame 5 2.png",
+          "name" : "Frame 5 2",
+          "position" : {
+            "scale" : 1.34,
+            "translation-in-points" : [
+              0,
+              0
+            ]
+          }
+        }
+      ],
+      "shadow" : {
+        "kind" : "neutral",
+        "opacity" : 0.5
+      },
+      "translucency" : {
+        "enabled" : true,
+        "value" : 0.5
+      }
+    }
+  ],
+  "supported-platforms" : {
+    "circles" : [
+      "watchOS"
+    ],
+    "squares" : "shared"
+  }
+}
